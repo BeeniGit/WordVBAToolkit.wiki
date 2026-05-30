@@ -4,7 +4,9 @@
 3. Copy and paste the download file "WordVBAToolkit_template.dotm" in the following path :
    ```bash
    C:\Users\{Your_User_Name}\AppData\Roaming\Microsoft\Word\STARTUP
-5. Open Microsoft Word and enjoy 
+⚠️ Don't forget to change the ```{Your_User_Name}``` by your session name
+
+4. Open Microsoft Word and enjoy 
 
 ---
 
@@ -15,3 +17,4 @@ The execution of the macros must be enabled in the Word options, to do so, follo
 3. Open the tab ```Macro Settings```
 4. Select ```Disable all macros with notifications``` if you want to enable the macro at every start-up of Word
 5. Select ```Enable all macros``` if you want to enable every time the macro 
+<img src="https://github.com/BeeniGit/WordVBAToolkit/blob/ProjectInit/images/TrustCenter.png" alt="Alt Text" style="width:40%; height:auto;">
