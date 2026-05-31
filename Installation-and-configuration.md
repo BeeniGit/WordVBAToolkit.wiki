@@ -1,4 +1,4 @@
-# Installation # 
+# ⬇️ Installation # 
 1. Close Microsoft Word
 2. [Download the latest release](https://github.com/BeeniGit/WordVBAToolkit/releases/latest)
 3. Copy and paste the download file "WordVBAToolkit_template.dotm" in the following path :
@@ -10,7 +10,7 @@
 
 ---
 
-# Configuration #
+# 🔧 Configuration #
 The execution of the macros must be enabled in the Word options, to do so, follow these steps : 
 1. Open the Word ```Options``` (bottom left corner in ```file``` tab)
 2. Open the ```Trust Center``` and click on the ```Trust Center Settings``` button
