@@ -13,8 +13,8 @@ This toolkit provides standalone UserForms integrated into Word to automate repe
 
 ### 1. Getting Started
 New to the project? Start here to set up your environment.
-*   **[Installation & Setup](https://github.com/BeeniGit/WordVBAToolkit/wiki/Installation-and-configuration)**: Learn how to install the macros, enable security settings in Word, and add the tools to your ribbon.
-*   **[Requirements](https://github.com/BeeniGit/WordVBAToolkit/wiki/Installation-and-configuration#configuration)**: Compatible Word versions and system prerequisites.
+*   **[Installation](https://github.com/BeeniGit/WordVBAToolkit/wiki/Installation-and-configuration)**: Learn how to install the macros.
+*   **[Configuration](https://github.com/BeeniGit/WordVBAToolkit/wiki/Installation-and-configuration#-configuration)**: Compatible Word versions and system prerequisites.
 
 ### 2. User Guides
 Detailed instructions on how to use the available tools.
