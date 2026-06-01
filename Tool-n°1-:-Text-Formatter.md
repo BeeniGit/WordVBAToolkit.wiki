@@ -1,4 +1,7 @@
 # Text formatter
+*Best for: Styling specific terms, highlighting keywords, or applying complex styles to text strings.*
+
+This utility focuses on **precision text manipulation**. It allows you to search for a specific character string and apply a combination of styles (Bold, Italic, Font Size, Color, etc.) instantly. A key feature is its ability to distinguish between **partial matches** (formatting text inside a word) and **whole words**, giving you granular control over where changes are applied. The built-in **live preview** ensures you see the exact result before committing changes to your document.
 
 ## 🚀 Launch the tool
 It's possible to launch the tool into two different ways: 
@@ -21,6 +24,19 @@ After completing these steps, the following form will appear:
 
 ## ✨ Features
 The *Text Formatting Tool* offers a comprehensive suite of options to customize text appearance directly within your Word document. Designed for flexibility, it allows you to modify existing text or insert new styled content seamlessly.
+
+### 🔣 Input Syntax & Multi-Search
+
+The tool accepts **any standard character** (letters, numbers, symbols) in your search string, with two specifics exceptions: the **semicolon (`;`)** and **spaces (` `)**.
+
+*   **The Separator Rule:** The semicolon (`;`) is reserved as a **multi-search delimiter**.
+*   **How it works:** If you enter multiple strings separated by semicolons, the tool will process them as a batch operation, applying your selected formatting to **all** listed strings simultaneously.
+
+**Examples:**
+*   **Single Search:** Entering `important` will format only the word "important".
+*   **Multi-Search:** Entering `important;urgent;note` will automatically find and format "important", "urgent", and "note" in one click.
+
+> **Information:** If you need to search for a literal semicolon character within your text, this current version does not support it.
 
 ### 🔍 Smart Text Selection
 Choose how the tool targets your text with a dedicated toggle button:
@@ -59,6 +75,9 @@ Here are some uses cases exemples on a Lorem ipsum text :
 
 ## ❗ Errors list
 All of the errors messages that can occur for this tool are listed below :
+* **No characters in the field** : This error message apear when there is no characters 
 
 ## ⚠️ Limitations
-No limitations are know at the moment.
+This tool does not support changing the format of these characters : 
+* **semicolon (`;`)**
+* **spaces (` `)**
