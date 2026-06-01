@@ -61,13 +61,13 @@ The form includes a real-time preview panel that automatically updates at every 
 When all parameters (strings and formatting options) have been enter, you can click on the ```OK``` button and a pop-up will apear when the formatting will be finish.
 
 Here are some uses cases exemples on a Lorem ipsum text : 
+* Search for partial match the strings **"et"** and **"con"**
+
+<img src="https://github.com/BeeniGit/WordVBAToolkit/blob/ProjectInit/images/FormattingPartialMatchWord.png" alt="Alt Text" style="width:80%; height:auto;">
+
 * Search for the perfect match the string **"et"**
 
 <img src="https://github.com/BeeniGit/WordVBAToolkit/blob/ProjectInit/images/FormattingMatchWord.png" alt="Alt Text" style="width:80%; height:auto;">
-
-* Search for partial match the string **"con"**
-
-<img src="https://github.com/BeeniGit/WordVBAToolkit/blob/ProjectInit/images/FormattingPartialMatchWord.png" alt="Alt Text" style="width:80%; height:auto;">
 
 * The final result : 
 
@@ -75,7 +75,7 @@ Here are some uses cases exemples on a Lorem ipsum text :
 
 ## ❗ Errors list
 All of the errors messages that can occur for this tool are listed below :
-* **No characters in the field** : This error message apear when there is no characters 
+* **No characters in the field** : This error message appears when there are no **characters** or **spaces (` `)** in the user field.
 
 ## ⚠️ Limitations
 This tool does not support changing the format of these characters : 
