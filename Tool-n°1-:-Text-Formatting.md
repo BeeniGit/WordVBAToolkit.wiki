@@ -1,7 +1,8 @@
-# Text formatter
+# Text formatting
 *Best for: Styling specific terms, highlighting keywords, or applying complex styles to text strings.*
 
-This utility focuses on **precision text manipulation**. It allows you to search for a specific character string and apply a combination of styles (Bold, Italic, Font Size, Color, etc.) instantly. A key feature is its ability to distinguish between **partial matches** (formatting text inside a word) and **whole words**, giving you granular control over where changes are applied. The built-in **live preview** ensures you see the exact result before committing changes to your document.
+It allows you to search for a specific character string and apply a combination of styles (Bold, Italic, Font Size, Color, etc.) instantly. A key feature is its ability to distinguish between **partial matches** (formatting text inside a word) and **whole words**, giving you granular control over where changes are applied. 
+The built-in **live preview** ensures that you see the exact result before committing changes to the document.
 
 ## 🚀 Launch the tool
 It's possible to launch the tool into two different ways: 
@@ -23,14 +24,15 @@ After completing these steps, the following form will appear:
 <img src="https://github.com/BeeniGit/WordVBAToolkit/blob/ProjectInit/images/TextFormattingForm.png" alt="Alt Text" style="width:70%; height:auto;">
 
 ## ✨ Features
-The *Text Formatting Tool* offers a comprehensive suite of options to customize text appearance directly within your Word document. Designed for flexibility, it allows you to modify existing text or insert new styled content seamlessly.
+The *Text Formatting Tool* offers a comprehensive suite of options to customize the appearance of text directly in the Word document. Designed for flexibility, it allows you to modify existing text or insert new styled content seamlessly.
 
 ### 🔣 Input Syntax & Multi-Search
 
-The tool accepts **any standard character** (letters, numbers, symbols) in your search string, with two specifics exceptions: the **semicolon (`;`)** and **spaces (` `)**.
+The tool accepts **any standard character** (letters, numbers, symbols) in the search string, with two specifics exceptions: the **semicolon (`;`)** and **spaces (` `)**.
 
 *   **The Separator Rule:** The semicolon (`;`) is reserved as a **multi-search delimiter**.
-*   **How it works:** If you enter multiple strings separated by semicolons, the tool will process them as a batch operation, applying your selected formatting to **all** listed strings simultaneously.
+*   **The space Rule:** The space(` `) is reserved deleted in every strings at the beginning of the processus.
+*   **How it works:** If you enter multiple strings separated by semicolons, the tool will process them as a batch operation, applying the selected formatting to **all** listed strings simultaneously.
 
 **Examples:**
 *   **Single Search:** Entering `important` will format only the word "important".
@@ -58,7 +60,7 @@ A complete toolbar is available to define the visual style of your target text:
 The form includes a real-time preview panel that automatically updates at every options changes.
 
 ## 🎯  Uses cases
-When all parameters (strings and formatting options) have been enter, you can click on the ```OK``` button and a pop-up will apear when the formatting will be finish.
+When all parameters (strings and formatting options) have been enter, you can click on the ```OK``` button and a pop-up will apear when the formatting is complete.
 
 Here are some uses cases exemples on a Lorem ipsum text : 
 * Search for partial match the strings **"et"** and **"con"**
