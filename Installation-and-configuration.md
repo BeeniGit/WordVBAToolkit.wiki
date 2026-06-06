@@ -15,7 +15,7 @@ The execution of the macros must be enabled in the Word options, to do so, follo
 3. Open the tab ```Macro Settings```
 4. Select ```Disable all macros with notifications``` if you want to enable the macro at every start-up of Word
 5. Select ```Enable all macros``` if you want to enable every time the macro 
-<img src="https://github.com/BeeniGit/WordVBAToolkit/blob/ProjectInit/images/TrustCenter.png" alt="Alt Text" style="width:40%; height:auto;">
+<img src="https://github.com/BeeniGit/WordVBAToolkit/blob/main/images/Setup/TrustCenter.png" alt="Alt Text" style="width:40%; height:auto;">
 
 
 # ⚙️ Systems requirements #
