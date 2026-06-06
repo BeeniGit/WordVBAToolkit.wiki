@@ -9,19 +9,19 @@ It's possible to launch the tool into two different ways:
 
 ### Macros section 
 1. Open the Macros section Microsoft Word (the ```Developper``` option must be enable) or press ```Alt + F8```.
-<img src="https://github.com/BeeniGit/WordVBAToolkit/blob/ProjectInit/images/MacrosInterface.png" alt="Alt Text" style="width:40%; height:auto;">
+<img src="https://github.com/BeeniGit/WordVBAToolkit/blob/main/images/Setup/MacrosInterface.png" alt="Alt Text" style="width:40%; height:auto;">
 
 2. Select the macro named ```Text_Formatting_Form``` and click on the ```Run``` button.
 
 ### Word Ribon
 1. In the Microsoft Word ribbon, click on the tab named "WordVBAToolkit".
-<img src="https://github.com/BeeniGit/WordVBAToolkit/blob/ProjectInit/images/ToolkitRibbon.png" alt="Alt Text" style="width:80%; height:auto;">
+<img src="https://github.com/BeeniGit/WordVBAToolkit/blob/main/images/Setup/ToolkitRibbon.png" alt="Alt Text" style="width:80%; height:auto;">
 
 2. Click ont the icon ```Text formatting```.
 
 After completing these steps, the following form will appear:
 
-<img src="https://github.com/BeeniGit/WordVBAToolkit/blob/ProjectInit/images/TextFormattingForm.png" alt="Alt Text" style="width:70%; height:auto;">
+<img src="https://github.com/BeeniGit/WordVBAToolkit/blob/main/images/TextFormatting/TextFormattingForm.png" alt="Alt Text" style="width:70%; height:auto;">
 
 ## ✨ Features
 The *Text Formatting Tool* offers a comprehensive suite of options to customize the appearance of text directly in the Word document. Designed for flexibility, it allows you to modify existing text or insert new styled content seamlessly.
@@ -67,19 +67,19 @@ When all parameters (strings and formatting options) have been enter, you can cl
 Here are some uses cases examples on a Lorem ipsum text : 
 * Search for partial match the strings **"et"** and **"con"**.
 
-<img src="https://github.com/BeeniGit/WordVBAToolkit/blob/ProjectInit/images/FormattingPartialMatchWord.png" alt="Alt Text" style="width:80%; height:auto;">
+<img src="https://github.com/BeeniGit/WordVBAToolkit/blob/main/images/TextFormatting/FormattingPartialMatchWord.png" alt="Alt Text" style="width:80%; height:auto;">
 
 * Search for the perfect match the string **"et"**.
 
-<img src="https://github.com/BeeniGit/WordVBAToolkit/blob/ProjectInit/images/FormattingMatchWord.png" alt="Alt Text" style="width:80%; height:auto;">
+<img src="https://github.com/BeeniGit/WordVBAToolkit/blob/main/images/TextFormatting/FormattingMatchWord.png" alt="Alt Text" style="width:80%; height:auto;">
 
 * Search for the partial match the string **"t"** and ignore modifications of the font size and font color.
 
-<img src="https://github.com/BeeniGit/WordVBAToolkit/blob/ProjectInit/images/FormattingNoModifications.png" alt="Alt Text" style="width:80%; height:auto;">
+<img src="https://github.com/BeeniGit/WordVBAToolkit/blob/main/images/TextFormatting/FormattingNoModifications.png" alt="Alt Text" style="width:80%; height:auto;">
 
 * The final result : 
 
-<img src="https://github.com/BeeniGit/WordVBAToolkit/blob/ProjectInit/images/FormattingResult.png" alt="Alt Text" style="width:80%; height:auto;">
+<img src="https://github.com/BeeniGit/WordVBAToolkit/blob/main/images/TextFormatting/FormattingResult.png" alt="Alt Text" style="width:80%; height:auto;">
 
 ## ❗ Errors list
 All of the errors messages that can occur for this tool are listed below :
