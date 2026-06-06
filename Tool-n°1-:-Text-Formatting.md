@@ -64,7 +64,7 @@ The form includes a real-time preview panel that automatically updates at every 
 ## 🎯  Uses cases
 When all parameters (strings and formatting options) have been enter, you can click on the ```OK``` button and a pop-up will apear when the formatting is complete.
 
-Here are some uses cases exemples on a Lorem ipsum text : 
+Here are some uses cases examples on a Lorem ipsum text : 
 * Search for partial match the strings **"et"** and **"con"**.
 
 <img src="https://github.com/BeeniGit/WordVBAToolkit/blob/ProjectInit/images/FormattingPartialMatchWord.png" alt="Alt Text" style="width:80%; height:auto;">
