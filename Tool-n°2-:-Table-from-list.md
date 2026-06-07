@@ -95,6 +95,15 @@ Here are some uses cases examples:
 
 ## ❗ Errors list
 All of the errors messages that can occur for this tool are listed below :
+* **Please select a CSV file** : This error message appears when you click on the ok button but you did not selec the CSV file.
+* **No words found in the CSV file** : This error message appears when the macro could not found any words into the CSV file.
+* **Please enter numeric values for the columns and rows** : This error message appears when you enter a non numeric character in the rows and columns fields.
+* **Please enter at least 1 columns or rows** : This error message appears when you enter a value less than 1 in the rows and columns fields.
+* **Please enter fewer than 30 columns or rows** : This error message appears when you enter a value more than 30 in the rows and columns fields.
+* **Please enter numeric values for the words column** : This error message appears when you enter a non numeric character in the words columns fields.
+* **Please enter at least 1 columns or rows** : This error message appears when you enter a value less than 1 in the words columns fields.
+* **Please enter fewer than 30 columns or rows** : This error message appears when you enter a value more than 30 in the words columns fields.
 
 ## ⚠️ Limitations
-This tool does not support
+This tool does not support : 
+* **CSV (Macintosh)**
