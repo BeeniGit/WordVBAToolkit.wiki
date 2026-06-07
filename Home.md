@@ -19,17 +19,16 @@ New to the project? Start here to set up your environment.
 
 ### 2. User Guides
 Detailed instructions on how to use the available tools.
-*   **[Text Formatting Tool](https://github.com/BeeniGit/WordVBAToolkit/wiki/Tool-n%C2%B01-:-Text-Formatter)**: How to use the character string formatter, available styles, and usage examples.
+*   **[Text Formatting Tool](https://github.com/BeeniGit/WordVBAToolkit/wiki/Tool-n%C2%B01-:-Text-Formatting)**: How to use the character string formatter, available styles, and usage examples.
 *   **[Table From List Tool](https://github.com/BeeniGit/WordVBAToolkit/wiki/Tool-n%C2%B02-:-Table-from-list)**: Guide to preparing CSV files, configuring table dimensions, and applying automated formatting to imported data.
 
 ### 3. Development & Contribution
 Interested in extending the toolkit?
-*   **[Architecture Overview](Architecture-Overview)**: Understanding the VBA module structure and UserForm logic.
-*   **[Contributing Guidelines](Contributing-Guidelines)**: How to add new tools, report bugs, or suggest features.
+*   **[Contributing Guidelines](https://github.com/BeeniGit/WordVBAToolkit/wiki/Contributions)**: How to add new tools, report bugs, or suggest features.
 
 ## 🛠 Current Status
 *   **Version**: Initial Release (ProjectInit)
-*   **Active Tools**: 2 (Text Formatter, CSV Importer)
+*   **Active Tools**: 2 (Text Formattinf, Table From List)
 *   **Status**: Active Development
 
 > **Note**: This project relies on VBA macros. Ensure your Word security settings allow macro execution to use these tools effectively.
