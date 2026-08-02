@@ -57,7 +57,7 @@ To contribute, you will need a local installation of the following softwares :
         {yourToolName}.show
     End Sub
     ```
-    3. Once you have made these modifications, you need to add the new tool to the ribbon. For this open your word file .dotm with the tool Office RibbonX Editor. In the .xml file add the new button to the ribbon using the following structure :
+    3. Once you have made these modifications, you need to add the new tool to the ribbon. For this open your word file .dotm with the tool **Office RibbonX Editor**. In the .xml file add the new button to the ribbon using the following structure :
     ```
     <button id="btn{yourToolName}"
             label="{your Tool Name}"
@@ -128,6 +128,8 @@ Your local folder should look like this before committing:
   │   │   ├── {Newtools}.frm
   │   │   └── {Newtools}.frx (Auto-generated binary resource file, mandatory)
   │   ├── /modules
+  │   │   ├── Config.bas
+  │   │   ├── Config_Ribbon.bas
   │   │   ├── Forms.bas
   │   │   ├── GenericsFunctions.bas
   │   │   ├── TextFormatting.bas
@@ -149,7 +151,7 @@ git add src/*.frm src/*.frx src/*.bas
 git commit -m "feat: added shuffle option to CSV importer"
 ```
 2.  Push: Push your branch to your forked repository.
-3.  Pull Request: Open a Pull Request (PR) against the ProjectInit (or main) branch of the original repository.
+3.  Pull Request: Open a Pull Request (PR) against the **main** branch of the original repository.
    *  Describe clearly what you changed.
    *  Include screenshots of the new UI if applicable.
    *  Explain how to test the new feature.
