@@ -20,15 +20,18 @@ The update status is visible in two distinct locations:
     - **"A new version is available : [Version Number]."** (Newer version detected)
     - **"Connection error."** (Network unreachable during check)
     - **"Data extraction error."** (Failed to parse version data from the source)
-    - **"Unverified because of your preferences."** (Check disabled by user)
+    - **"Unverified because of your preferences."** (Check disabled by user
 
     **Actions available in the About window:**
-    - **Git release Button:** Opens the direct link to the latest official release tag.
+    - **Release informations Button:** Opens the direct link to the latest official release tag.
     - **Manual Check Button:** Forces an immediate verification, ignoring the 24-hour cooldown timer.
+
+<img src="https://github.com/BeeniGit/WordVBAToolkit/blob/main/images/Setup/AboutForm.png" alt="Alt Text" style="width:80%; height:auto;">
 
 - The Word Ribbon
     - A dedicated button appears on the Word ribbon **only** when a new version is detected.
     - Clicking this button immediately opens the latest official release tag, providing a quick path to update without navigating menus.
+<img src="https://github.com/BeeniGit/WordVBAToolkit/blob/main/images/Setup/ToolkitRibbon.png" alt="Alt Text" style="width:80%; height:auto;">
 
 ### 3. Offline Mode & Privacy Preferences
 Recognizing that some users operate in secure or isolated environments, the system includes a **Non-Notification Mode**.
