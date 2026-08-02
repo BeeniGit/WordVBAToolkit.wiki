@@ -3,7 +3,7 @@
 ## Overview
 This VBA project includes an integrated update verification system designed to ensure users are running the latest official version of the tool. The system operates seamlessly in the background, checking for new releases against the official repository while respecting user connectivity constraints.
 
-## Key Features
+## ✨ Key Features
 
 ### 1. Automated Daily Checks
 - **Frequency:** The system performs an update check only **once per day** to optimize performance and network usage.
@@ -13,21 +13,22 @@ This VBA project includes an integrated update verification system designed to e
 ### 2. User Interface Integration
 The update status is visible in two distinct locations:
 
-#### A. The "About" Window
-When opening the **About** dialog, the system displays the current status using one of the following messages:
-- **"You are already up to date."** (Current version matches the latest release)
-- **"A new version is available : [Version Number]."** (Newer version detected)
-- **"Connection error."** (Network unreachable during check)
-- **"Data extraction error."** (Failed to parse version data from the source)
-- **"Unverified because of your preferences."** (Check disabled by user)
+- The "About" Window
+    
+    When opening the **About** dialog, the system displays the current status using one of the following messages:
+    - **"You are already up to date."** (Current version matches the latest release)
+    - **"A new version is available : [Version Number]."** (Newer version detected)
+    - **"Connection error."** (Network unreachable during check)
+    - **"Data extraction error."** (Failed to parse version data from the source)
+    - **"Unverified because of your preferences."** (Check disabled by user)
 
-**Actions available in the About window:**
-- **Git release Button:** Opens the direct link to the latest official release tag.
-- **Manual Check Button:** Forces an immediate verification, ignoring the 24-hour cooldown timer.
+    **Actions available in the About window:**
+    - **Git release Button:** Opens the direct link to the latest official release tag.
+    - **Manual Check Button:** Forces an immediate verification, ignoring the 24-hour cooldown timer.
 
-#### B. The Word Ribbon
-- A dedicated button appears on the Word ribbon **only** when a new version is detected.
-- Clicking this button immediately opens the latest official release tag, providing a quick path to update without navigating menus.
+- The Word Ribbon
+    - A dedicated button appears on the Word ribbon **only** when a new version is detected.
+    - Clicking this button immediately opens the latest official release tag, providing a quick path to update without navigating menus.
 
 ### 3. Offline Mode & Privacy Preferences
 Recognizing that some users operate in secure or isolated environments, the system includes a **Non-Notification Mode**.
@@ -35,7 +36,7 @@ Recognizing that some users operate in secure or isolated environments, the syst
 - **Behavior:** When enabled, the system skips the update check entirely. The "About" window will display *"Unverified because of your preferences,"* and no ribbon button will appear.
 - **Control:** Users can toggle this preference to suit their working environment.
 
-## Technical Logic Flow
+## 🔧 Technical Logic Flow
 1. **Startup:** On initialization, the tool reads the data into the user computer to check the timestamp of the last verification.
 2. **Condition Check:**
    - If the user has disabled notifications → Skip check.
